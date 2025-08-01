@@ -22,7 +22,7 @@ package org.mitre.openid.connect.client.service.impl;
 
 import java.util.Map;
 
-import javax.annotation.PostConstruct;
+import jakarta.annotation.PostConstruct;
 
 import org.mitre.oauth2.model.RegisteredClient;
 import org.mitre.openid.connect.client.service.ClientConfigurationService;
@@ -58,7 +58,7 @@ public class StaticClientConfigurationService implements ClientConfigurationServ
 	/**
 	 * Get the client configured for this issuer
 	 *
-	 * @see org.mitre.openid.connect.client.service.ClientConfigurationService#getClientConfiguration(java.lang.String)
+	 * @see org.mitre.openid.connect.client.service.ClientConfigurationService#getClientConfiguration(ServerConfiguration)
 	 */
 	@Override
 	public RegisteredClient getClientConfiguration(ServerConfiguration issuer) {

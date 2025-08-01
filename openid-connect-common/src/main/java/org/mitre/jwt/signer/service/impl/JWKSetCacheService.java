@@ -20,11 +20,12 @@
  */
 package org.mitre.jwt.signer.service.impl;
 
+import java.util.concurrent.Callable;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.TimeUnit;
 
-import org.apache.http.client.HttpClient;
-import org.apache.http.impl.client.HttpClientBuilder;
+import org.apache.hc.client5.http.classic.HttpClient;
+import org.apache.hc.client5.http.impl.classic.HttpClientBuilder;
 import org.mitre.jose.keystore.JWKSetKeyStore;
 import org.mitre.jwt.encryption.service.JWTEncryptionAndDecryptionService;
 import org.mitre.jwt.encryption.service.impl.DefaultJWTEncryptionAndDecryptionService;
@@ -80,7 +81,7 @@ public class JWKSetCacheService {
 	 * @param jwksUri
 	 * @return
 	 * @throws ExecutionException
-	 * @see com.google.common.cache.Cache#get(java.lang.Object)
+	 * @see com.google.common.cache.Cache#get(Object, Callable)
 	 */
 	public JWTSigningAndValidationService getValidator(String jwksUri) {
 		try {

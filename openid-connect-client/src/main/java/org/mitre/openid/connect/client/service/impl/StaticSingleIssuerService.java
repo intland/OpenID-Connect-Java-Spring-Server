@@ -20,8 +20,8 @@
  */
 package org.mitre.openid.connect.client.service.impl;
 
-import javax.annotation.PostConstruct;
-import javax.servlet.http.HttpServletRequest;
+import jakarta.annotation.PostConstruct;
+import jakarta.servlet.http.HttpServletRequest;
 
 import org.mitre.openid.connect.client.model.IssuerServiceResponse;
 import org.mitre.openid.connect.client.service.IssuerService;
@@ -53,7 +53,7 @@ public class StaticSingleIssuerService implements IssuerService {
 	/**
 	 * Always returns the configured issuer URL
 	 *
-	 * @see org.mitre.openid.connect.client.service.IssuerService#getIssuer(javax.servlet.http.HttpServletRequest)
+	 * @see org.mitre.openid.connect.client.service.IssuerService#getIssuer(HttpServletRequest)
 	 */
 	@Override
 	public IssuerServiceResponse getIssuer(HttpServletRequest request) {
